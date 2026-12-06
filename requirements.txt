@@ -85,7 +85,7 @@ nanobind==2.7.0
 nest-asyncio==1.6.0
 networkx==3.4.2
 ninja==1.11.1.4
-nltk==3.9.1
+nltk==3.10.4
 nodeenv==1.9.1
 numba==0.61.0
 numexpr==2.10.2
