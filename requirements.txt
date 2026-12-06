@@ -12,7 +12,7 @@ attrs==25.3.0
 bitsandbytes==0.45.5
 blake3==1.0.4
 cachetools==5.5.2
-certifi==2025.4.26
+certifi==2026.10.18
 cfgv==3.4.0
 chardet==5.2.0
 charset-normalizer==3.4.2
