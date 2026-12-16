@@ -41,7 +41,7 @@ fastapi-cli==0.0.7
 fastrlock==0.8.3
 filelock==3.18.0
 frozenlist==1.6.0
-fsspec==2025.3.0
+fsspec==2026.6.0
 genlm-backend==0.1.0
 gguf==0.10.0
 h11==0.16.0
