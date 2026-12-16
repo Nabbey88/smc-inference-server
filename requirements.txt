@@ -23,7 +23,7 @@ comm==0.2.2
 compressed-tensors==0.9.2
 cupy-cuda12x==13.4.1
 DataProperty==1.1.0
-datasets==3.6.0
+datasets==5.0.1
 debugpy==1.8.14
 decorator==5.2.1
 depyf==0.18.0
