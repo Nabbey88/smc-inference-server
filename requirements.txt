@@ -127,7 +127,7 @@ psutil==7.0.0
 ptyprocess==0.7.0
 pure_eval==0.2.3
 py-cpuinfo==9.0.0
-pyarrow==20.0.0
+pyarrow==23.0.1
 pybind11==2.13.6
 pycountry==24.6.1
 pydantic==2.11.4
