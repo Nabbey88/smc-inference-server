@@ -68,7 +68,7 @@ llguidance==0.7.19
 llvmlite==0.44.0
 lm-format-enforcer==0.10.11
 lm-eval
-lxml==5.4.0
+lxml==6.1.0
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
 matplotlib-inline==0.1.7
