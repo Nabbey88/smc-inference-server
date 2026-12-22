@@ -50,7 +50,7 @@ httptools==0.6.4
 httpx==0.28.1
 huggingface-hub==0.30.2
 identify==2.6.10
-idna==3.10
+idna==3.15
 importlib_metadata==8.7.0
 interegular==0.3.3
 jedi==0.19.2
