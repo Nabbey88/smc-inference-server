@@ -153,7 +153,7 @@ sacrebleu==2.5.1
 safetensors==0.5.3
 scikit-learn==1.6.1
 scipy==1.15.2
-sentencepiece==0.2.0
+sentencepiece==0.2.1
 setuptools==80.3.1
 shellingham==1.5.4
 six==1.17.0
