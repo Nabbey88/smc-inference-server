@@ -192,7 +192,7 @@ wcwidth==0.2.13
 websockets==15.0.1
 word2number==1.1
 xformers==0.0.29.post2
-xgrammar==0.1.17
+xgrammar==0.1.32
 xxhash==3.5.0
 yarl==1.20.0
 zipp==3.21.0
